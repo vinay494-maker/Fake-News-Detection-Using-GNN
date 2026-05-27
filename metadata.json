@@ -1,0 +1,5 @@
+{
+  "name": "NeuroGraph - Fake News GNN",
+  "description": "An advanced Single Page Application demonstrating Fake News Detection using simulated Graph Neural Networks and Large Language Models.",
+  "requestFramePermissions": []
+}
